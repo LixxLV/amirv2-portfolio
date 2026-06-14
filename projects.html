@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Projects</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<div id="videoModal"
+class="video-modal">
+
+    <div class="video-container">
+
+        <span class="close-btn"
+        onclick="closeVideo()">
+
+        &times;
+
+        </span>
+
+        <video id="popupVideo"
+        controls>
+
+        </video>
+
+    </div>
+
+</div>
+
+<body>
+<div id="progress-bar"></div>
+<script src="script.js"></script>
+<header>
+
+<div class="logo">
+Amir Zakwan
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="academic.html">Academic</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="projects.html" class="active">Projects</a></li>
+<li><a href="achievements.html">Achievements</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="projects">
+
+<h1>My Projects</h1>
+
+<div class="project-grid">
+
+
+<div class="project-card reveal">
+
+    <img src="images/video.jpg" alt="Video">
+
+    <div class="project-content">
+
+        <h3>Digital Audio & Video Project</h3>
+
+        <p>
+        Produced multimedia content involving audio editing,
+        video production and post-processing techniques.
+        </p>
+
+        <a href="#"
+        class="project-btn"
+        onclick="openVideo('videos/audio-video.mp4')">
+
+        Watch Video
+
+        </a>
+
+    </div>
+
+</div>
+
+<div class="project-card reveal">
+
+    <img src="images/ai.jpg" alt="AI Project">
+
+    <div class="project-content">
+
+        <h3>Artificial Intelligence Classification System</h3>
+
+        <p>
+        Built a machine learning model capable of classifying images
+        into cat and dog categories with confidence score predictions.
+        Implemented image preprocessing and AI inference techniques.
+        </p>
+
+        <a href="https://lixxlv.github.io/ProjectAI/"
+        class="project-btn"
+        target="_blank">
+
+        View Project
+
+        </a>
+
+    </div>
+
+</div>
+
+<div class="project-card reveal">
+
+    <img src="images/animation.jpg" alt="Animation">
+
+    <div class="project-content">
+
+        <h3>3D Animation Project</h3>
+
+        <p>
+        Created a 3D animation project involving modelling, animation and
+        multimedia production techniques.
+        </p>
+
+        <a href="#"
+        class="project-btn"
+        onclick="openVideo('videos/animation.mp4')">
+
+        Watch Video
+
+        </a>
+
+    </div>
+
+</div>
+
+<div class="project-card reveal">
+
+    <img src="images/portfolio.jpg" alt="Portfolio">
+
+    <div class="project-content">
+
+        <h3>Personal Digital Portfolio</h3>
+
+        <p>
+        A responsive portfolio website developed using HTML, CSS and JavaScript
+        to showcase academic achievements, projects and technical skills.
+        </p>
+
+    </div>
+
+</div>
+
+<div class="project-card reveal">
+
+    <img src="images/database.jpg" alt="Database">
+
+    <div class="project-content">
+
+        <h3>Database Management Project</h3>
+
+        <p>
+        Designed relational databases and SQL queries for academic projects
+        using MySQL and database management concepts.
+        </p>
+
+    </div>
+
+</div>
+
+<div class="project-card reveal">
+
+    <img src="images/swiftscoot.jpg" alt="SwiftScoot">
+
+    <div class="project-content">
+
+        <h3>SwiftScoot Rental System</h3>
+
+        <p>
+        A system analysis and design project for campus scooter rental services.
+        Developed UML diagrams and Software Requirements Specification (SRS).
+        </p>
+
+    </div>
+
+</div>
+
+<div class="project-card reveal">
+
+<img src="images/java.jpg" alt="Java">
+
+    <div class="project-content">
+
+    <h3>Java Programming Project</h3>
+
+        <p>
+        Developed Java applications using object-oriented programming,
+        exception handling and GUI concepts.
+        </p>
+
+    </div>
+
+</div>
+
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Amir Zakwan | Digital Portfolio</p>
+</footer>
+
+</body>
+</html> 
